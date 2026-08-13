@@ -14,7 +14,7 @@ Software Developer focused on backend development, APIs and business systems.
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 </div>
 
-### statistics
+### Stats
 <a href="https://github-stats-extended.vercel.app/api?username=hyago-rdgs&show_icons=true&rank_icon=github&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515">
   <img
     height="200"
