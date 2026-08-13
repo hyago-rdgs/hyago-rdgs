@@ -1,6 +1,7 @@
 # Hi, I'm Hyago Rodrigues 👋
 
 **Software Developer | Backend**
+
 Software Developer focused on backend development, APIs and business systems.
 
 ### Tech Stack
